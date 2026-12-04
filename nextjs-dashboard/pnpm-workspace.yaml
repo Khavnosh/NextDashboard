@@ -1,0 +1,12 @@
+packages:
+  - .
+allowBuilds:
+  builds: true
+minimumReleaseAge: 2880
+permissions:
+  bcrypt:
+    build: false
+  builds:
+    skills: true
+  sharp:
+    build: false
